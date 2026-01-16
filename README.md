@@ -1,4 +1,4 @@
-#INTERVIW QUESTIONS 
+# INTERVIW QUESTIONS 
 
 1. What is dynamic typing?
 
@@ -98,7 +98,7 @@ b = a
 ✔ Memory is managed automatically (Garbage Collection)
 
 
-#OUTPUT 
+# OUTPUT 
 
 <img width="434" height="279" alt="image" src="https://github.com/user-attachments/assets/29075e00-5bf8-4e71-9ee7-d131200b8321" />
 
